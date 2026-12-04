@@ -2,7 +2,7 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Adobe Experience Manager Guides의 제품 설명서를 살펴보십시오.
 breadcrumb-title: AEM Guides 설명서
-source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 10%
@@ -729,3 +729,4 @@ ht-degree: 10%
       - [키 작업](./knowledge-base/kb-articles/content-architecture/working-with-keys.md)
       - [AEM Guides에서 생성된 AEM Sites 페이지에서 컨텍스트 기반 콘텐츠 변수(CCVAR) 활성화](./knowledge-base/kb-articles/publishing/enabling-contextual-content-variables-in-aem-sites-via-aemguides.md)
   - {hide-from-toc}[산소 커넥터 사용](./oxygen-connector/use-aem-connector.md)
+
