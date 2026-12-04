@@ -3,7 +3,7 @@ title: AEM GUIDES - API
 description: 컨텐츠 supply chain을 AEM Guides REST API 및 Java SDK과 연결하여 컨텐츠 수집, 번역, 게시 및 자산 후처리를 자동화하는 방법에 대해 알아봅니다
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 53b06c0648bb8196d8c58605780006868f7d403f
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 0%
@@ -42,10 +42,10 @@ AEM Guides API를 통해 콘텐츠 라이프사이클의 모든 단계를 자동
 ## 관련 리소스
 
 - 세션 데모에 사용된 **[Postman 컬렉션을 다운로드](./assets/aem-guides-api-demo-postman.zip)**&#x200B;합니다. 이 안내서에서는 콘텐츠 수집, 번역, 게시 및 에셋 후처리를 다룹니다. 또한 샘플 DITA 콘텐츠, Postman 환경 및 설치 단계와 함께 추가 정보를 포함합니다.
-- **AEM Guides API 설명서** - [Experience League](https://experienceleague.adobe.com/ko/docs/experience-manager-guides/using/api-reference/introduction)
+- **AEM Guides API 설명서** - [Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
 - **AEM Guides용 Java SDK(온-프레미스)** - [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)의 `com.adobe.aem:aem-guides-sdk-api` 및 [Javadoc 참조](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)
 - [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview) 및 [Javadoc 참조](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)의 **AEM Guides as a Cloud Service용 Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
-- **커뮤니티 포럼** - Experience League에서 세션별 커뮤니티 상호 작용을 보려면 [AEM Guides 포럼](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=ko)을 방문하십시오.
+- **커뮤니티 포럼** - Experience League에서 세션별 커뮤니티 상호 작용을 보려면 [AEM Guides 포럼](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions)을 방문하십시오.
 
 ## 연락처
 
