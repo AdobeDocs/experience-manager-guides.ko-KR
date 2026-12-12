@@ -19,7 +19,7 @@ AEM Guides API를 통해 콘텐츠 라이프사이클의 모든 단계를 자동
 
 ## 세션 레코딩
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509177?captions=kor)
 
 ## 강조 표시
 
