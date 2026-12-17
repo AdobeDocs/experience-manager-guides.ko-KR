@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # 5.2.0 서비스 팩 1 릴리스의 문제가 해결되었습니다(2026년 9월)
@@ -70,6 +70,11 @@ ht-degree: 0%
 - 항목 또는 맵 내에서 DAM 콘텐츠에 대한 참조에 `scope="external"`을(를) 사용하면 자산의 상대 경로가 GUID로 대체됩니다. (GUIDES-35605)
 - UUID 마이그레이션 전에 만든 콘텐츠의 경우, **파일 계층 구조 유지** 및 **실제 파일 이름 사용** 옵션이 선택된 맵을 다운로드하면 원래 상대 파일 경로를 유지하는 대신 `scope="external"`을(를) 가진 `topicref`, `xref` 및 `conref` 요소의 `href` 값이 GUID 기반 파일 이름으로 잘못 변환됩니다. 그 결과 외부 참조가 끊어집니다. (GUIDES-46526)
 - Assets UI를 통해 에셋을 업로드할 때 업로드 상태가 표시되지 않습니다. (GUIDES-7207)
+
+## 산소 연결기
+
+- UUID AEM Guides 커넥터를 사용하여 Oxygen XML Author에서 큰 DITA 맵을 열면 Oxygen이 응답하지 않고 맵을 체크 아웃하는 데 예상보다 시간이 오래 걸립니다. (GUIDES-13646)
+- Oxygen XML 작성자의 UUID AEM Guides 커넥터를 통해 열린 파일을 작성할 때 속성 선택기는 전역 폴더 프로필의 속성 값만 표시합니다. 파일의 폴더에 적용된 폴더 수준 프로필에 정의된 값이 표시되지 않습니다. (GUIDES-62204)
 
 ## 알려진 문제
 

@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # 5.2.0 서비스 팩 3 릴리스(2026년 11월)의 문제가 해결되었습니다.
@@ -69,6 +69,11 @@ ht-degree: 0%
 - 이동 API, 이름 바꾸기 API 및 Assets UI를 사용하면 GUID 기반 파일 이름이 있는 DITA 에셋의 이름을 사람이 읽을 수 있는 파일 이름으로 변경하지 못합니다. 이제 Assets의 이름을 사람이 읽을 수 있는 파일 이름으로 바꿀 수 있지만 GUID 기반 파일 이름을 다른 GUID 기반 파일 이름으로 바꾸는 것은 여전히 허용되지 않습니다. (GUIDES-43006, GUIDES-59684)
 - 비UUID 설정에서 UUID 설정으로 마이그레이션된 이미지와 같은 비DITA 자산을 다른 버전으로 되돌리거나 분기하면 해당 UUID가 변경됩니다. 에셋에 대한 기존 참조가 더 이상 확인되지 않고 해당 에셋을 참조하는 항목에서 이미지가 손상되어 표시됩니다. (GUIDES-58414)
 - Experience Manager Guides 서비스 팩을 설치하면 AEM **도구** 섹션에서 ACS Commons와 같이 이전에 설치된 외부 도구가 제거됩니다. (GUIDES-60365)
+
+## 산소 연결기
+
+- UUID AEM Guides 커넥터를 사용하여 Oxygen XML Author에서 큰 DITA 맵을 열면 Oxygen이 응답하지 않고 맵을 체크 아웃하는 데 예상보다 시간이 오래 걸립니다. (GUIDES-13646)
+- Oxygen XML 작성자의 UUID AEM Guides 커넥터를 통해 열린 파일을 작성할 때 속성 선택기는 전역 폴더 프로필의 속성 값만 표시합니다. 파일의 폴더에 적용된 폴더 수준 프로필에 정의된 값이 표시되지 않습니다. (GUIDES-62204)
 
 ## 알려진 문제
 

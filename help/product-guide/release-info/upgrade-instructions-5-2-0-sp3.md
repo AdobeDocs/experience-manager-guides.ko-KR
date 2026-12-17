@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: aa4de29e96d7e140730c6c36c925b906429944f8
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '913'
-ht-degree: 3%
+source-wordcount: '926'
+ht-degree: 4%
 ---
 # 5.2.0 서비스 팩 3 릴리스(2026년 11월)의 업그레이드 지침
 
@@ -53,6 +53,7 @@ ht-degree: 3%
 
 | 릴리스 | 산소 커넥터 창 | 산소 커넥터 Mac | Oxygen 창에서 편집 | Oxygen Mac에서 편집 |
 | --- | --- | --- |--- |--- |
+| 5.2.0 서비스 팩 3(UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2.3 | 2.3 |
 | 5.2.0 서비스 팩 3(UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2.3 | 2.3 |
 
 ### 기술 자료 템플릿 버전
