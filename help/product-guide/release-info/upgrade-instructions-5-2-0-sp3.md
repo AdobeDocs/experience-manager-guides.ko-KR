@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: aa4de29e96d7e140730c6c36c925b906429944f8
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '913'
-ht-degree: 3%
+source-wordcount: '926'
+ht-degree: 4%
 ---
 # 5.2.0 서비스 팩 3 릴리스(2026년 11월)의 업그레이드 지침
 
@@ -40,7 +40,7 @@ ht-degree: 3%
 |---|---|---|----|
 | 5.2.0 서비스 팩 3(UUID) | 5.2.2 | [AEM Guides SDK API 5.2.2](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/5.2.2/) | [Javadoc 5.2.2](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html) |
 
-자세한 내용은 [Maven Central 저장소에서 API JAR 구성 및 사용](https://experienceleague.adobe.com/ko/docs/experience-manager-guides/using/api-reference/introduction)을 참조하십시오.
+자세한 내용은 [Maven Central 저장소에서 API JAR 구성 및 사용](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)을 참조하십시오.
 
 
 ### FrameMaker 및 FrameMaker Publishing Server
@@ -53,6 +53,7 @@ ht-degree: 3%
 
 | 릴리스 | 산소 커넥터 창 | 산소 커넥터 Mac | Oxygen 창에서 편집 | Oxygen Mac에서 편집 |
 | --- | --- | --- |--- |--- |
+| 5.2.0 서비스 팩 3(UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2.3 | 2.3 |
 | 5.2.0 서비스 팩 3(UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2.3 | 2.3 |
 
 ### 기술 자료 템플릿 버전
@@ -85,7 +86,7 @@ Experience Manager Guides 5.2.0 서비스 팩 3 업그레이드 프로세스를 
 >
 > - **AEM 6.5 LTS의 경우**: Experience Manager Guides 5.2.0 서비스 팩 3은 AEM 6.5 LTS 서비스 팩 2에서만 지원됩니다.
 > - **AEM 6.5**&#x200B;의 경우: Experience Manager Guides 5.2.0 서비스 팩 3은 AEM 6.5 서비스 팩 24, 23 및 22에서만 지원됩니다.
-> - 현재 AEM 6.5를 사용 중이며 AEM 6.5 LTS로 이동할 계획이라면 Experience Manager Guides 5.2.0 업그레이드를 진행하기 전에 먼저 AEM 업그레이드를 완료해야 합니다. 자세한 내용은 [Adobe Experience Manager(AEM) 6.5 LTS로 업그레이드](https://experienceleague.adobe.com/ko/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade)를 참조하십시오.
+> - 현재 AEM 6.5를 사용 중이며 AEM 6.5 LTS로 이동할 계획이라면 Experience Manager Guides 5.2.0 업그레이드를 진행하기 전에 먼저 AEM 업그레이드를 완료해야 합니다. 자세한 내용은 [Adobe Experience Manager(AEM) 6.5 LTS로 업그레이드](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade)를 참조하십시오.
 > - 현재 AEM 6.5를 사용 중이며 AEM 6.5 서비스 팩 24 이상으로 이동할 계획이라면 먼저 AEM 업그레이드를 완료해야 합니다. 완료되면 Experience Manager Guides 5.2.0을 다시 설치합니다. Experience Manager Guides 5.2.1을 설치하기 전에
 
 Experience Manager Guides 버전 5.2.0 서비스 팩 3으로 업그레이드하기 전에 다음 사항을 고려해야 합니다.
